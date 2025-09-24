@@ -1,0 +1,127 @@
+.home {
+  background-color: #47617b;
+  padding: 100px;
+  color: white;
+}
+
+.col {
+  padding: 20px;
+}
+
+.Course {
+  padding: 20px;
+  background-color: #D0CFAF;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.courseheading {
+  font-weight: 900;
+  font-family: "Geist", sans-serif;
+  font-size: 5vw;
+}
+
+.paragraph {
+  font-size: larger;
+  font-family: "Geist", sans-serif;
+}
+
+.homebutton {
+  background-color: #f0e28a;
+  border-radius: 10px;
+  font-family: "Geist", sans-serif;
+  padding: 10px 19px;
+  border: none;
+  margin-top: 17px;
+  font-weight: 500;
+}
+
+.searchbar {
+  width: 65%;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.subheading {
+  font-weight: 500;
+  font-size: large;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 600;
+}
+
+.heading2 {
+  padding: 20px;
+  font-size: 30px;
+  font-family: "Libre Baskerville", serif;
+  font-weight: 700;
+  text-align: center;
+}
+
+.journey {
+  font-size: 15px;
+}
+
+.cards {
+  background-color: #D6D6C2;
+  margin: 0 15px;
+  border-radius: 10px;
+}
+
+body {
+  background-color: #D0CFAF
+}
+
+.card-body {
+  background-color: rgb(214, 214, 137);
+}
+
+.pfp {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.info {
+  font-size: medium;
+}
+
+.name {
+  font-size: large;
+  display: inline;
+}
+
+.namebox {
+  display: inline;
+}
+
+.Sign-Up{
+  background-color: #47617b;
+  font-family: "Geist", sans-serif;
+  color: white;
+  text-align: center;
+  padding: 40px 50px;
+  margin-top: 50px;
+}
+
+.signup-heading{
+  font-weight: 900;
+  font-size: 3vw;
+}
+
+li{
+  display: inline-block;
+  margin-right: 20px;
+}
+
+footer{
+  text-align: center;
+  padding: 40px 50px;
+}
+
+a{
+  text-decoration: none;
+  color: #476488;
+  font-weight: 500;
+  font-size: large;
+}
+
